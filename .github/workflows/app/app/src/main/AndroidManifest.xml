@@ -15,7 +15,7 @@
         android:allowBackup="true"
         android:label="Tipper Tracking Client"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Material3.Dark.NoActionBar"
+        android:theme="@style/Theme.AppCompat.NoActionBar"
         android:usesCleartextTraffic="true">
 
         <activity
